@@ -1,2 +1,10 @@
-first hash example 
-d033e22ae348aeb5660fc2140aec35850c4da997
+Class Exercise - 1
+o Crack the following hash using JohnTheRipper :
+o d033e22ae348aeb5660fc2140aec35850c4da997
+1. Identify the hash’s type.
+2. Use the following wordlist:
+• admin
+• ecom
+• Aa123456789
+• qwerty
+2.	Crack the hash using john the ripper.
